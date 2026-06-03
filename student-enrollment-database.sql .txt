@@ -1,0 +1,12 @@
+CREATE TABLE [dbo].[Students] (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    StudentName NVARCHAR(MAX) NOT NULL,
+    Programme NVARCHAR(MAX) NOT NULL,
+    EnrollmentStatus NVARCHAR(MAX) NOT NULL
+);
+
+INSERT INTO Students (StudentName, Programme, EnrollmentStatus) VALUES ('John Tan', 'Software Engineering', 'Active');
+INSERT INTO Students (StudentName, Programme, EnrollmentStatus) VALUES ('Nur Aisyah', 'Data Science', 'Pending');
+INSERT INTO Students (StudentName, Programme, EnrollmentStatus) VALUES ('Lim Wei Jian', 'Information Systems', 'Active');
+INSERT INTO Students (StudentName, Programme, EnrollmentStatus) VALUES ('Batu ', 'khan', 'Active');
+INSERT INTO Students (StudentName, Programme, EnrollmentStatus) VALUES ('Emperor Nasir', 'Dance', 'Pending');
